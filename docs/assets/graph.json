@@ -17,6 +17,14 @@
    "url": "platform/misconception-silos-are-the-root-cause-of-slowness/"
   },
   {
+   "id": "cognitive-load",
+   "title": "Cognitive load",
+   "capability": "platform",
+   "type": "concept",
+   "maturity": "seed",
+   "url": "platform/cognitive-load/"
+  },
+  {
    "id": "golden-path",
    "title": "Golden path",
    "capability": "platform",
@@ -31,6 +39,14 @@
    "type": "source",
    "maturity": "seed",
    "url": "sources/rfc-1034/"
+  },
+  {
+   "id": "cognitive-load-theory-sciencedirect",
+   "title": "Cognitive Load Theory (ScienceDirect)",
+   "capability": "platform",
+   "type": "source",
+   "maturity": "seed",
+   "url": "sources/cognitive-load-theory-sciencedirect/"
   },
   {
    "id": "thinking-in-platforms",
@@ -93,6 +109,11 @@
    "kind": "sources"
   },
   {
+   "source": "cognitive-load",
+   "target": "cognitive-load-theory-sciencedirect",
+   "kind": "sources"
+  },
+  {
    "source": "golden-path",
    "target": "sprawl",
    "kind": "related"
@@ -105,6 +126,11 @@
   {
    "source": "rfc-1034",
    "target": "how-dns-works",
+   "kind": "related"
+  },
+  {
+   "source": "cognitive-load-theory-sciencedirect",
+   "target": "cognitive-load",
    "kind": "related"
   },
   {

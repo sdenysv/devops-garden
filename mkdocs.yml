@@ -61,6 +61,7 @@ nav:
           - Golden path: platform/golden-path.md
           - "Misconception: Silos are the root cause of slowness": platform/misconception-silos-are-the-root-cause-of-slowness.md
           - "Misconception: Creativity requires unlimited freedom": platform/misconception-creativity-requires-unlimited-freedom.md
+          - Cognitive load: platform/cognitive-load.md
       - Infrastructure:
           - infrastructure/index.md
           - Networking:
@@ -71,6 +72,7 @@ nav:
       - sources/index.md
       - Thinking in Platforms: sources/thinking-in-platforms.md
       - RFC 1034: sources/rfc-1034.md
+      - Cognitive Load Theory (ScienceDirect): sources/cognitive-load-theory-sciencedirect.md
   - Glossary:
       - glossary/index.md
       - Sprawl: glossary/sprawl.md
