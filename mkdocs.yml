@@ -18,6 +18,10 @@ extra_css:
 plugins:
   - search
   - tags
+  - git-revision-date-localized:
+      type: date
+      enable_creation_date: true
+      fallback_to_build_date: true
 markdown_extensions:
   - admonition
   - tables
