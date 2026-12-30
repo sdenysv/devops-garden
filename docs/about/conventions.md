@@ -4,6 +4,7 @@ title: Conventions
 
 # Conventions
 
+- A capability folder (`docs/<capability>/`) is created with its first note, with an `index.md` and a nav entry. No empty folders.
 - One idea per note. Split when a note covers two.
 - File names: lowercase, hyphens, unique across the whole wiki (links use the name).
 - Required frontmatter: `title`, `capability`, `type`, `maturity`.
