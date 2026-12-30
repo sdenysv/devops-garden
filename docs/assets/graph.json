@@ -41,12 +41,12 @@
    "url": "sources/rfc-1034/"
   },
   {
-   "id": "cognitive-load-theory-sciencedirect",
-   "title": "Cognitive Load Theory (ScienceDirect)",
+   "id": "cognitive-load-theory-researchgate",
+   "title": "Cognitive Load Theory (ResearchGate)",
    "capability": "platform",
    "type": "source",
    "maturity": "seed",
-   "url": "sources/cognitive-load-theory-sciencedirect/"
+   "url": "sources/cognitive-load-theory-researchgate/"
   },
   {
    "id": "thinking-in-platforms",
@@ -110,7 +110,7 @@
   },
   {
    "source": "cognitive-load",
-   "target": "cognitive-load-theory-sciencedirect",
+   "target": "cognitive-load-theory-researchgate",
    "kind": "sources"
   },
   {
@@ -129,7 +129,7 @@
    "kind": "related"
   },
   {
-   "source": "cognitive-load-theory-sciencedirect",
+   "source": "cognitive-load-theory-researchgate",
    "target": "cognitive-load",
    "kind": "related"
   },
