@@ -12,69 +12,36 @@ sources: [thinking-in-platforms]
 
 # Golden path
 
-A golden path is a service the platform offers for a recurring need, shaped so that following it is the easiest and safest way to get the result.
-Users take it because it is convenient. Nobody forces them.
+The term was first introduced in 2018 by Charity Majors, who published a blog post titled *Software Sprawl, The Golden Path, and Scaling Teams With Agency.* In that article she argued that growing startups eventually need to **replace sprawling tools and workflows with golden paths** that **developers can follow**, to achieve repeatable results quickly.
 
-## Problem
+She could easily have written *"replace sprawling tools and workflows with more structured workflows,"* but she **intentionally chose the word path**. The distinction matters because the **term creates a contrast with the bureaucratic tendency** in many organizations to impose rigid processes that **users eventually abandon**.
 
-Teams grow and every team picks its own tools and workflows. That is [sprawl](../glossary/sprawl.md).
-The usual answer is a rigid, central process. People find it annoying and eventually abandon it, so sprawl comes back.
+Applying the concept of paths has **several implications.** First, they should **not be invented in isolation**. The people building them **observe how users already work** and **identify patterns** that repeat again and again. **Paths evolve from observation rather than imagination.** They are discovered and reinforced over time.
 
-The term comes from Charity Majors (2018, *Software Sprawl, The Golden Path, and Scaling Teams With Agency*).
-Her argument: growing startups need to replace sprawling tools and workflows with golden paths developers can follow, to get repeatable results quickly.
-She picked "path" on purpose, as a contrast to bureaucratic processes.
+A **college courtyard** is a great example of organically created golden paths.
+Users tell us clearly what routes they need.
 
-## Approach
+![College courtyard with paths worn into the grass](../assets/golden-path-courtyard.jpg)
 
-**Discover it, don't invent it.**
-Watch how users already work and look for patterns that repeat.
-Paths come from observation, not imagination. The book's example is a college courtyard: people wear down grass where they actually walk, and that tells you where to put the paved route.
-When you see enough repeatability, reinforce that path.
+Whenever we observe enough **repeatability**, we can **reinforce certain paths**. Users stay on them because **it's convenient**, **not** because we **force** them to.
 
-**Shape of a path.**
-Input comes in through an interface, a capability does the work within defined criteria, and an output comes back that the user can use.
-Example: a team needs a database. They give size and type, the capability provisions it within policy, and they get back credentials and connection details.
+## Path is an offer not a mandate
 
-**Make it an offer, not a mandate.**
-If it is well designed it becomes the path of least resistance. When it does not fit a situation, users can step off it and reach their goal another way.
+Second, paths function as an **offer** rather than a **mandate**. In Part 1 we discussed the tension between flexibility and standardization. Paths provide **an elegant way to resolve that tension**. **If designed well**, they become **the path of least resistance.** Users follow them because they make work easier and safer. Yet when a path does not fit a particular situation, users can still step away from it and pursue their goal through other means.
 
-**Standardize by design.**
-Expose configuration, but ship defaults so well chosen that users rarely change them.
-Users can override, most will not need to.
-How much complexity the platform absorbs and how much it exposes is a product decision, not a property of the underlying workflow.
+Third, the term introduces a useful level of abstraction, the simplified layer that hides underlying complexity while preserving the outcome. A path may be **implemented through different tools or exposed through multiple interfaces**. It may even **vary slightly between teams.** Yet the **underlying path remains the same**. It describes the **coordinated set of actions** that reliably **produce the output the user needs.**
 
-**The path is not the tool.**
-One path can be implemented with different tools, exposed through several interfaces (cli, portal button, api, chat, ai agent), and even vary a bit between teams.
-The path stays the same. It is the concept that organizes the moving parts to produce the outcome.
+For that reason, the **path is not the tool itself**. It is **the concept that organizes all the moving parts** required to produce the **outcome**. If you apply this idea in industries with their own terminology, you may **choose a different name.** What matters is preserving the underlying meaning.
 
-**Fit into existing workflows.**
-Interfaces should blend into how people already work. The interface is often an existing chat or intranet button wired to a capability, and a poor fit is one of the most common reasons platforms fail to get adopted.
+## Degrees of freedom
 
-## Forces / trade-offs
+Some promises are intentionally cut narrow.
 
-| more freedom | more rigidity |
-|---|---|
-| more surface area, risk and maintenance | less adaptability, less room for creativity |
+Other promises are designed as what Charity Major calls **a golden path**. They expose rich configuration options but **ship with defaults** so well chosen that users rarely deviate. In Boyan's organization, a provision environment capability might allow parameter changes but be engineered so that the standard configuration is secure, cost-efficient, and performant. **Users can override, but most won't need to.** This approach of "could do something but choose not to" for the sake of convenience is what we call **standardizing by design.**
 
-Neither end is better. Each capability has to be positioned deliberately.
-The golden path sits in between: rich options, strong defaults.
+The key insight is that freedom lives in the design of the promise. It's not a property of the underlying workflow, but a product decision about **how much complexity the platform absorbs and how much it exposes.**
 
-## When to use
-
-- You see the same need over and over (databases, environments, pipelines) and teams solve it in different ways.
-- You want standardization without a rigid process people will route around.
-
-## When not to use
-
-These come from my reading of the source, not from a list in the book.
-
-- You have not observed enough repeatability yet. A path built on a guess is a process in disguise.
-- The need is rare or very specific to one team. A narrow promise or no path may fit better.
-
-## Things to watch
-
-- If users keep stepping off the path, that is feedback. Something in the path does not fit, so refine it. Errors should say what went wrong and how to proceed.
-- If the promise leaks tool details, every tool change forces a renegotiation with users.
+More freedom increases surface area that introduces risk and maintenance overhead. More rigidity reduces adaptability and can limit user creativity. Neither extreme is inherently superior so each capability must be positioned deliberately.
 
 ## Related
 

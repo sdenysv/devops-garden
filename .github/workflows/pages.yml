@@ -14,9 +14,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
-      - run: python scripts/garden.py check
-      - run: python scripts/garden.py gen
-      - run: mkdocs build --strict
+      - name: Lint notes (frontmatter, links)
+        run: python scripts/garden.py check
+      - name: Update recently added, maturity board and graph
+        run: python scripts/garden.py gen
+      - name: Build site (backlinks and capability pages are added by the mkdocs hook)
+        run: mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
   deploy:
