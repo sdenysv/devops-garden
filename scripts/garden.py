@@ -50,7 +50,28 @@ def gen():
         lines.append("")
     (DOCS/"about"/"maturity.md").write_text("\n".join(lines))
     print("generated maturity board")
+    recent()
     graph()
+
+def added_date(p):
+    import subprocess, datetime
+    out = subprocess.run(["git", "log", "--diff-filter=A", "--format=%aI", "--", str(p)],
+                         cwd=ROOT, capture_output=True, text=True).stdout.split()
+    if out: return out[-1][:10]
+    return datetime.date.fromtimestamp(p.stat().st_mtime).isoformat()
+
+def recent(limit=5):
+    n = notes(); items = []
+    for stem,(p,fm,t) in n.items():
+        rel = p.relative_to(DOCS)
+        if stem == "index" or "about" in rel.parts or not (fm.get("type") and fm.get("maturity")): continue
+        items.append((added_date(p), fm.get("title", stem), fm["type"], fm["capability"], rel.as_posix()))
+    items.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    lines = [f"- [{title}]({rel}) ({typ}, {cap}), {d}" for d,title,typ,cap,rel in items[:limit]]
+    idx = DOCS/"index.md"; s = idx.read_text()
+    s = re.sub(r"(<!-- recent:start -->\n).*?(<!-- recent:end -->)", lambda m: m.group(1) + "\n".join(lines) + "\n" + m.group(2), s, flags=re.S)
+    idx.write_text(s)
+    print(f"updated recent notes ({len(lines)})")
 
 def graph():
     n = notes()

@@ -27,3 +27,14 @@ block-beta
 - See the [maturity board](about/maturity.md) for what needs tending.
 - See the [graph](about/graph.md) for how notes connect.
 - Browse by capability in the navigation.
+
+## Recently added
+
+<!-- recent:start -->
+- [dig cheatsheet](infrastructure/networking/dig-cheatsheet.md) (reference, infrastructure), 2026-12-30
+- [Thinking in Platforms](sources/thinking-in-platforms.md) (source, platform), 2026-12-30
+- [TTL (time to live)](glossary/ttl.md) (glossary, infrastructure), 2026-12-30
+- [Sprawl](glossary/sprawl.md) (glossary, platform), 2026-12-30
+- [RFC 1034, Domain names - concepts and facilities](sources/rfc-1034.md) (source, infrastructure), 2026-12-30
+<!-- recent:end -->
+
