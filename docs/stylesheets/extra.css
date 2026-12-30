@@ -16,6 +16,21 @@
   color: #d9a441;
 }
 
+/* links: gold on dark, darker gold on light for contrast.
+   body[...][data-md-color-primary] beats Material's palette selectors. */
+body[data-md-color-scheme="slate"],
+body[data-md-color-scheme="slate"][data-md-color-primary],
+body[data-md-color-scheme="slate"][data-md-color-accent] {
+  --md-typeset-a-color: #e0b05a;
+  --md-accent-fg-color: #f0c675;
+}
+body[data-md-color-scheme="default"],
+body[data-md-color-scheme="default"][data-md-color-primary],
+body[data-md-color-scheme="default"][data-md-color-accent] {
+  --md-typeset-a-color: #9a6b12;
+  --md-accent-fg-color: #c58a1a;
+}
+
 /* navbar (header and tabs) background */
 .md-header,
 .md-tabs {
