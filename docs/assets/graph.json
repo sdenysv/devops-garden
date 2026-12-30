@@ -33,14 +33,6 @@
    "url": "platform/golden-path/"
   },
   {
-   "id": "rfc-1034",
-   "title": "RFC 1034, Domain names - concepts and facilities",
-   "capability": "infrastructure",
-   "type": "source",
-   "maturity": "seed",
-   "url": "sources/rfc-1034/"
-  },
-  {
    "id": "cognitive-load-theory-researchgate",
    "title": "Cognitive Load Theory (ResearchGate)",
    "capability": "platform",
@@ -63,38 +55,6 @@
    "type": "glossary",
    "maturity": "seed",
    "url": "glossary/sprawl/"
-  },
-  {
-   "id": "ttl",
-   "title": "TTL (time to live)",
-   "capability": "infrastructure",
-   "type": "glossary",
-   "maturity": "seed",
-   "url": "glossary/ttl/"
-  },
-  {
-   "id": "dig-cheatsheet",
-   "title": "dig cheatsheet",
-   "capability": "infrastructure",
-   "type": "reference",
-   "maturity": "seed",
-   "url": "infrastructure/networking/dig-cheatsheet/"
-  },
-  {
-   "id": "debug-dns-resolution",
-   "title": "Debug DNS resolution",
-   "capability": "infrastructure",
-   "type": "howto",
-   "maturity": "seed",
-   "url": "infrastructure/networking/debug-dns-resolution/"
-  },
-  {
-   "id": "how-dns-works",
-   "title": "How DNS works",
-   "capability": "infrastructure",
-   "type": "concept",
-   "maturity": "seed",
-   "url": "infrastructure/networking/how-dns-works/"
   }
  ],
  "edges": [
@@ -124,11 +84,6 @@
    "kind": "sources"
   },
   {
-   "source": "rfc-1034",
-   "target": "how-dns-works",
-   "kind": "related"
-  },
-  {
    "source": "cognitive-load-theory-researchgate",
    "target": "cognitive-load",
    "kind": "related"
@@ -152,31 +107,6 @@
    "source": "thinking-in-platforms",
    "target": "misconception-creativity-requires-unlimited-freedom",
    "kind": "related"
-  },
-  {
-   "source": "ttl",
-   "target": "how-dns-works",
-   "kind": "related"
-  },
-  {
-   "source": "dig-cheatsheet",
-   "target": "how-dns-works",
-   "kind": "related"
-  },
-  {
-   "source": "dig-cheatsheet",
-   "target": "debug-dns-resolution",
-   "kind": "related"
-  },
-  {
-   "source": "debug-dns-resolution",
-   "target": "how-dns-works",
-   "kind": "related"
-  },
-  {
-   "source": "how-dns-works",
-   "target": "rfc-1034",
-   "kind": "sources"
   }
  ]
 }
