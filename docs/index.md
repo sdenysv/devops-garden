@@ -6,8 +6,8 @@ Notes start as seeds and grow. The garden is continuously growing and being refi
 ```mermaid
 block-beta
     columns 5
-    seed["seed"] a1<["structure<br/>and link"]>(right) growing["growing"] a2<["verify and<br/>cite sources"]>(right) evergreen["evergreen"]
-    n1["rough capture,<br/>may be wrong"] space n2["structured, linked,<br/>partly verified"] space n3["trusted, reviewed,<br/>sources cited"]
+    seed["seed"] a1<[" "]>(right) growing["growing"] a2<[" "]>(right) evergreen["evergreen"]
+    n1["rough capture,<br/>may be wrong"] t1["structure<br/>and link"] n2["structured, linked,<br/>partly verified"] t2["verify and<br/>cite sources"] n3["trusted, reviewed,<br/>sources cited"]
     back["a note returns to growing when something changes"]:5
 
     style seed fill:none,stroke:#d9a441,stroke-width:1px,stroke-dasharray:4 3
@@ -15,6 +15,8 @@ block-beta
     style evergreen fill:none,stroke:#d9a441,stroke-width:4px
     style a1 fill:none,stroke:#d9a441,stroke-width:1px
     style a2 fill:none,stroke:#d9a441,stroke-width:1px
+    style t1 fill:none,stroke:none,color:#d9a441
+    style t2 fill:none,stroke:none,color:#d9a441
     style n1 fill:none,stroke:none,color:#888
     style n2 fill:none,stroke:none,color:#888
     style n3 fill:none,stroke:none,color:#888
