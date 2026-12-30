@@ -15,7 +15,7 @@ sources: [thinking-in-platforms]
 The belief is that knowledge work suffers under process constraints.
 Quite the contrary.
 
-Bach composed under strictly enforced rules of harmony, structure, and form.
+Sebastian Bach composed under strictly enforced rules of harmony, structure, and form.
 The constraints did not suppress creativity, it shaped and focused it.
 
 Without constraints, effort disperses, learning does not accumulate, and every problem gets reinvented from scratch.
