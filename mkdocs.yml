@@ -59,6 +59,7 @@ nav:
       - Platform:
           - platform/index.md
           - Golden path: platform/golden-path.md
+          - "Misconception: Silos are the root cause of slowness": platform/misconception-silos-are-the-root-cause-of-slowness.md
       - Infrastructure:
           - infrastructure/index.md
           - Networking:

@@ -1,6 +1,14 @@
 {
  "nodes": [
   {
+   "id": "misconception-silos-are-the-root-cause-of-slowness",
+   "title": "Misconception: Silos are the root cause of slowness",
+   "capability": "platform",
+   "type": "concept",
+   "maturity": "seed",
+   "url": "platform/misconception-silos-are-the-root-cause-of-slowness/"
+  },
+  {
    "id": "golden-path",
    "title": "Golden path",
    "capability": "platform",
@@ -67,6 +75,11 @@
  ],
  "edges": [
   {
+   "source": "misconception-silos-are-the-root-cause-of-slowness",
+   "target": "thinking-in-platforms",
+   "kind": "sources"
+  },
+  {
    "source": "golden-path",
    "target": "sprawl",
    "kind": "related"
@@ -89,6 +102,11 @@
   {
    "source": "thinking-in-platforms",
    "target": "golden-path",
+   "kind": "related"
+  },
+  {
+   "source": "thinking-in-platforms",
+   "target": "misconception-silos-are-the-root-cause-of-slowness",
    "kind": "related"
   },
   {
