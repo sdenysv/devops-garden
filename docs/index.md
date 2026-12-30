@@ -4,13 +4,21 @@ A personal knowledge base for devops, SRE and platform engineering.
 Notes start as seeds and grow. The garden is continuously growing and being refined.
 
 ```mermaid
-flowchart LR
-    S["🌱 seed<br/>rough capture, may be wrong"]
-    G["🌿 growing<br/>structured, linked, partly verified"]
-    E["🌳 evergreen<br/>trusted, reviewed, sources cited"]
-    S -->|structure and link| G
-    G -->|verify and cite sources| E
-    E -.->|new insight or change| G
+stateDiagram-v2
+    direction LR
+    seed --> growing: structure and link
+    growing --> evergreen: verify and cite sources
+    evergreen --> growing: new insight or change
+
+    note right of seed
+        rough capture, may be wrong
+    end note
+    note right of growing
+        structured, linked, partly verified
+    end note
+    note right of evergreen
+        trusted, reviewed, sources cited
+    end note
 ```
 
 - Start with [the framework](about/framework.md) to see how notes are organised.
