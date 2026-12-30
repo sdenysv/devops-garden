@@ -12,7 +12,7 @@ sources: [thinking-in-platforms]
 
 # Misconception: Silos are the root cause of slowness
 
-The word "silo" has become increasingly loaded in most business con-texts. When people say silo, they usually mean communication break-down, information hoarding, narrow self-interest, and indifference to everyone outside the boundary. And those things are genuinely counter-productive. But the flip side of what people often call a silo is specializa-tion, and the two are not the same, even if they often appear together.
+The word "silo" has become increasingly loaded in most business contexts. When people say silo, they usually mean communication breakdown, information hoarding, narrow self-interest, and indifference to everyone outside the boundary. And those things are genuinely counter-productive. But the flip side of what people often call a silo is specialization, and the two are not the same, even if they often appear together.
 
 **Specialization works when experts manage complex areas behind clear boundaries** so **others can use the capability** without needing to understand everything inside it.
 

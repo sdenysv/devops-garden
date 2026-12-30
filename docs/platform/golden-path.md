@@ -37,7 +37,7 @@ For that reason, the **path is not the tool itself**. It is **the concept that o
 
 Some promises are intentionally cut narrow.
 
-Other promises are designed as what Charity Major calls **a golden path**. They expose rich configuration options but **ship with defaults** so well chosen that users rarely deviate. In Boyan's organization, a provision environment capability might allow parameter changes but be engineered so that the standard configuration is secure, cost-efficient, and performant. **Users can override, but most won't need to.** This approach of "could do something but choose not to" for the sake of convenience is what we call **standardizing by design.**
+Other promises are designed as what Charity Majors calls **a golden path**. They expose rich configuration options but **ship with defaults** so well chosen that users rarely deviate. In Boyan's organization, a provision environment capability might allow parameter changes but be engineered so that the standard configuration is secure, cost-efficient, and performant. **Users can override, but most won't need to.** This approach of "could do something but choose not to" for the sake of convenience is what we call **standardizing by design.**
 
 The key insight is that freedom lives in the design of the promise. It's not a property of the underlying workflow, but a product decision about **how much complexity the platform absorbs and how much it exposes.**
 
