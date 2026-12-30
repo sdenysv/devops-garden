@@ -1,4 +1,13 @@
 ---
+title: Source template
+---
+
+# Source template
+
+Notes on a book, talk or paper. List the notes it produced so links run both ways.
+
+````markdown
+---
 title: TITLE
 capability: CAP
 type: source
@@ -16,3 +25,4 @@ Author, year, link.
 ## Key ideas
 
 ## Notes produced from this source
+````

@@ -1,4 +1,13 @@
 ---
+title: Howto template
+---
+
+# Howto template
+
+A step-by-step procedure or runbook. State the goal in one line and how to verify it.
+
+````markdown
+---
 title: TITLE
 capability: CAP
 type: howto
@@ -21,3 +30,4 @@ Goal, in one line.
 ## Verify
 
 ## Troubleshooting
+````

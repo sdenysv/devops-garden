@@ -36,6 +36,15 @@ nav:
       - Framework: about/framework.md
       - Conventions: about/conventions.md
       - Maturity board: about/maturity.md
+      - Templates:
+          - about/templates/index.md
+          - Concept: about/templates/concept.md
+          - Practice: about/templates/practice.md
+          - Howto: about/templates/howto.md
+          - Reference: about/templates/reference.md
+          - Decision: about/templates/decision.md
+          - Source: about/templates/source.md
+          - Glossary: about/templates/glossary.md
   - Capabilities:
       - Infrastructure:
           - infrastructure/index.md

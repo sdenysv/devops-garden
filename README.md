@@ -24,10 +24,9 @@ Notes link to each other with typed frontmatter keys: `depends_on`, `related`, `
 ```
 docs/
   <capability>/     one folder per capability, created with its first note
-  about/            framework, conventions, generated maturity board
+  about/            framework, conventions, templates, generated maturity board
   sources/          books, talks, papers
   glossary/         one short note per term
-templates/          one template per note type (copy to start a note)
 scripts/garden.py   check | gen | new
 mkdocs.yml          site config and nav
 .github/workflows/  builds and deploys to GitHub Pages on push to main

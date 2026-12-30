@@ -1,4 +1,13 @@
 ---
+title: Concept template
+---
+
+# Concept template
+
+Explains an idea and why it matters. Include the SRE view and the forces in tension.
+
+````markdown
+---
 title: TITLE
 capability: CAP
 type: concept
@@ -22,3 +31,4 @@ One paragraph summary.
 ## Where it bites (SRE view)
 
 ## Related
+````

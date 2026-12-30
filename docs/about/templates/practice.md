@@ -1,4 +1,13 @@
 ---
+title: Practice template
+---
+
+# Practice template
+
+A pattern or approach. Always say when to use it and when not to.
+
+````markdown
+---
 title: TITLE
 capability: CAP
 type: practice
@@ -23,3 +32,4 @@ sources: []
 ## When not to use
 
 ## Related
+````

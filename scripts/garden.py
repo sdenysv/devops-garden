@@ -53,7 +53,9 @@ def gen():
 
 def new():
     typ, cap, name = sys.argv[2:5]
-    tpl = (ROOT/"templates"/f"{typ}.md").read_text().replace("CAP",cap).replace("TITLE",name.replace("-"," ").capitalize())
+    page = (DOCS/"about"/"templates"/f"{typ}.md").read_text()
+    body = re.search(r"````markdown\n(.*?)\n````", page, re.S).group(1) + "\n"
+    tpl = body.replace("CAP",cap).replace("TITLE",name.replace("-"," ").capitalize())
     dest = DOCS/cap/f"{name}.md"; dest.parent.mkdir(parents=True, exist_ok=True); dest.write_text(tpl); print(dest)
 
 if __name__ == "__main__":
