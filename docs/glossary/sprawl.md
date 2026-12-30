@@ -4,7 +4,7 @@ capability: platform
 type: glossary
 maturity: seed
 tags: [platform]
-related: [thinking-in-platforms]
+related: [thinking-in-platforms, golden-path]
 ---
 
 # Sprawl

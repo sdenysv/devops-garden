@@ -1,6 +1,14 @@
 {
  "nodes": [
   {
+   "id": "golden-path",
+   "title": "Golden path",
+   "capability": "platform",
+   "type": "practice",
+   "maturity": "seed",
+   "url": "platform/golden-path/"
+  },
+  {
    "id": "rfc-1034",
    "title": "RFC 1034, Domain names - concepts and facilities",
    "capability": "infrastructure",
@@ -59,6 +67,16 @@
  ],
  "edges": [
   {
+   "source": "golden-path",
+   "target": "sprawl",
+   "kind": "related"
+  },
+  {
+   "source": "golden-path",
+   "target": "thinking-in-platforms",
+   "kind": "sources"
+  },
+  {
    "source": "rfc-1034",
    "target": "how-dns-works",
    "kind": "related"
@@ -66,6 +84,11 @@
   {
    "source": "thinking-in-platforms",
    "target": "sprawl",
+   "kind": "related"
+  },
+  {
+   "source": "thinking-in-platforms",
+   "target": "golden-path",
    "kind": "related"
   },
   {

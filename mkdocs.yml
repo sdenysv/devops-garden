@@ -56,6 +56,9 @@ nav:
           - Source: about/templates/source.md
           - Glossary: about/templates/glossary.md
   - Capabilities:
+      - Platform:
+          - platform/index.md
+          - Golden path: platform/golden-path.md
       - Infrastructure:
           - infrastructure/index.md
           - Networking:

@@ -4,7 +4,7 @@ capability: platform
 type: source
 maturity: seed
 tags: [platform, book]
-related: [sprawl]
+related: [sprawl, golden-path]
 ---
 
 # Thinking in Platforms
@@ -22,3 +22,4 @@ To build a product mindset for platform engineering.
 ## Notes produced from this source
 
 - [Sprawl](../glossary/sprawl.md)
+- [Golden path](../platform/golden-path.md)
