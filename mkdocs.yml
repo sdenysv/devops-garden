@@ -1,0 +1,52 @@
+site_name: Devops Garden
+site_description: devops/sre/platform notes, growing
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - scheme: slate
+      toggle: {icon: material/weather-sunny, name: Light mode}
+plugins:
+  - search
+  - tags
+markdown_extensions:
+  - admonition
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.highlight
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - About:
+      - Framework: about/framework.md
+      - Conventions: about/conventions.md
+      - Maturity board: about/maturity.md
+  - Capabilities:
+      - Delivery: delivery/index.md
+      - Reliability: reliability/index.md
+      - Observability: observability/index.md
+      - Infrastructure:
+          - infrastructure/index.md
+          - Networking:
+              - How DNS works: infrastructure/networking/how-dns-works.md
+              - dig cheatsheet: infrastructure/networking/dig-cheatsheet.md
+              - Debug DNS resolution: infrastructure/networking/debug-dns-resolution.md
+      - Security: security/index.md
+      - Platform: platform/index.md
+      - Cost: cost/index.md
+      - Organization: organization/index.md
+  - Sources:
+      - sources/index.md
+      - Thinking in Platforms: sources/thinking-in-platforms.md
+      - RFC 1034: sources/rfc-1034.md
+  - Glossary:
+      - glossary/index.md
+      - Sprawl: glossary/sprawl.md
+      - TTL: glossary/ttl.md

@@ -1,0 +1,13 @@
+---
+title: Conventions
+---
+
+# Conventions
+
+- One idea per note. Split when a note covers two.
+- File names: lowercase, hyphens, unique across the whole wiki (links use the name).
+- Required frontmatter: `title`, `capability`, `type`, `maturity`.
+- Optional: `tags`, `depends_on`, `related`, `contrasts_with`, `sources`.
+- Use relative markdown links in the body.
+- New note: copy a file from `docs/templates/`, or run `scripts/garden.py new <type> <capability> <name>`.
+- Before committing: `python scripts/garden.py check`.
