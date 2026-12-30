@@ -60,6 +60,7 @@ nav:
           - platform/index.md
           - Golden path: platform/golden-path.md
           - "Misconception: Silos are the root cause of slowness": platform/misconception-silos-are-the-root-cause-of-slowness.md
+          - "Misconception: Creativity requires unlimited freedom": platform/misconception-creativity-requires-unlimited-freedom.md
       - Infrastructure:
           - infrastructure/index.md
           - Networking:

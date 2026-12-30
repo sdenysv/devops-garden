@@ -1,6 +1,14 @@
 {
  "nodes": [
   {
+   "id": "misconception-creativity-requires-unlimited-freedom",
+   "title": "Misconception: Creativity requires unlimited freedom",
+   "capability": "platform",
+   "type": "concept",
+   "maturity": "seed",
+   "url": "platform/misconception-creativity-requires-unlimited-freedom/"
+  },
+  {
    "id": "misconception-silos-are-the-root-cause-of-slowness",
    "title": "Misconception: Silos are the root cause of slowness",
    "capability": "platform",
@@ -75,6 +83,11 @@
  ],
  "edges": [
   {
+   "source": "misconception-creativity-requires-unlimited-freedom",
+   "target": "thinking-in-platforms",
+   "kind": "sources"
+  },
+  {
    "source": "misconception-silos-are-the-root-cause-of-slowness",
    "target": "thinking-in-platforms",
    "kind": "sources"
@@ -107,6 +120,11 @@
   {
    "source": "thinking-in-platforms",
    "target": "misconception-silos-are-the-root-cause-of-slowness",
+   "kind": "related"
+  },
+  {
+   "source": "thinking-in-platforms",
+   "target": "misconception-creativity-requires-unlimited-freedom",
    "kind": "related"
   },
   {
