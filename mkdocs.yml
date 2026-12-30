@@ -13,6 +13,8 @@ theme:
       toggle: {icon: material/weather-night, name: Dark mode}
     - scheme: slate
       toggle: {icon: material/weather-sunny, name: Light mode}
+extra_css:
+  - stylesheets/extra.css
 plugins:
   - search
   - tags

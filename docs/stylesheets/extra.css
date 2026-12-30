@@ -1,0 +1,23 @@
+:root,
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1c1c1c;
+  --md-primary-fg-color--dark: #1c1c1c;
+  --md-primary-fg-color--light: #1c1c1c;
+  --md-primary-bg-color: #d9a441;
+  --md-primary-bg-color--light: #d9a441;
+}
+
+/* site title in the header and page titles */
+.md-header__title,
+.md-header__topic,
+.md-header__button.md-logo,
+.md-typeset h1 {
+  color: #d9a441;
+}
+
+/* navbar (header and tabs) background */
+.md-header,
+.md-tabs {
+  background-color: #1c1c1c;
+}
