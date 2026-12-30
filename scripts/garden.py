@@ -73,6 +73,29 @@ def recent(limit=5):
     idx.write_text(s)
     print(f"updated recent notes ({len(lines)})")
 
+def real_notes():
+    """stem -> (path, frontmatter, text) for notes that take part in the garden."""
+    out = {}
+    for stem,(p,fm,t) in notes().items():
+        rel = p.relative_to(DOCS)
+        if stem == "index" or "about" in rel.parts or not (fm.get("type") and fm.get("maturity")): continue
+        out[stem] = (p, fm, t)
+    return out
+
+def incoming():
+    """stem -> sorted list of stems that link to it (frontmatter links or body links)."""
+    n = real_notes()
+    by_path = {p.resolve(): s for s,(p,fm,t) in n.items()}
+    inc = collections.defaultdict(set)
+    for stem,(p,fm,t) in n.items():
+        for k in LINKS:
+            for v in fm.get(k) or []:
+                if v in n and v != stem: inc[v].add(stem)
+        for href in re.findall(r"\]\(([^)#]+\.md)\)", t):
+            tgt = by_path.get((p.parent / href).resolve())
+            if tgt and tgt != stem: inc[tgt].add(stem)
+    return {k: sorted(v) for k,v in inc.items()}
+
 def graph():
     n = notes()
     by_path = {p.resolve(): s for s,(p,fm,t) in n.items()}
