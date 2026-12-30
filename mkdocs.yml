@@ -2,6 +2,9 @@ site_name: Devops Garden
 site_description: devops/sre/platform notes, growing
 theme:
   name: material
+  favicon: assets/favicon.svg
+  icon:
+    logo: material/infinity
   features:
     - navigation.sections
     - navigation.indexes
