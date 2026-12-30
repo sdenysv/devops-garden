@@ -17,6 +17,9 @@ theme:
       toggle: {icon: material/weather-sunny, name: Light mode}
 extra_css:
   - stylesheets/extra.css
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/d3@7
+  - javascripts/graph.js
 plugins:
   - search
   - tags
@@ -29,13 +32,18 @@ markdown_extensions:
   - tables
   - toc: {permalink: true}
   - pymdownx.highlight
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Home: index.md
   - How Garden works:
       - Framework: about/framework.md
       - Conventions: about/conventions.md
       - Maturity board: about/maturity.md
+      - Graph: about/graph.md
       - Templates:
           - about/templates/index.md
           - Concept: about/templates/concept.md

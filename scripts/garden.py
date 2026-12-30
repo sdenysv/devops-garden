@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """garden.py check | gen | new <type> <capability> <name>"""
-import sys, re, pathlib, yaml, collections
+import sys, re, pathlib, yaml, collections, json
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -50,6 +50,35 @@ def gen():
         lines.append("")
     (DOCS/"about"/"maturity.md").write_text("\n".join(lines))
     print("generated maturity board")
+    graph()
+
+def graph():
+    n = notes()
+    by_path = {p.resolve(): s for s,(p,fm,t) in n.items()}
+    nodes = []
+    for stem,(p,fm,t) in n.items():
+        rel = p.relative_to(DOCS)
+        if stem == "index" or "about" in rel.parts or not (fm.get("type") and fm.get("maturity")): continue
+        nodes.append({"id": stem, "title": fm.get("title", stem), "capability": fm.get("capability"),
+                      "type": fm.get("type"), "maturity": fm.get("maturity"),
+                      "url": rel.with_suffix("").as_posix() + "/"})
+    ids = {x["id"] for x in nodes}
+    edges = {}
+    def add(a, b, kind):
+        if a == b or b not in ids: return
+        edges.setdefault((tuple(sorted((a, b))), kind), {"source": a, "target": b, "kind": kind})
+    for x in nodes:
+        p, fm, t = n[x["id"]]
+        for k in LINKS:
+            for v in fm.get(k) or []: add(x["id"], v, k)
+        for href in re.findall(r"\]\(([^)#]+\.md)\)", t):
+            tgt = by_path.get((p.parent / href).resolve())
+            if tgt: add(x["id"], tgt, "link")
+    typed = {pair for (pair, kind) in edges if kind != "link"}
+    out = [e for (pair, kind), e in edges.items() if kind != "link" or pair not in typed]
+    dest = DOCS/"assets"/"graph.json"; dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps({"nodes": nodes, "edges": out}, indent=1, ensure_ascii=False) + "\n")
+    print(f"generated graph: {len(nodes)} nodes, {len(out)} edges")
 
 def new():
     typ, cap, name = sys.argv[2:5]

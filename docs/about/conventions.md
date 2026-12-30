@@ -11,4 +11,4 @@ title: Conventions
 - Optional: `tags`, `depends_on`, `related`, `contrasts_with`, `sources`.
 - Use relative markdown links in the body.
 - New note: copy a block from [Templates](templates/index.md), or run `scripts/garden.py new <type> <capability> <name>`.
-- Before committing: `python scripts/garden.py check`.
+- Before committing: `python scripts/garden.py check`, then `python scripts/garden.py gen` (refreshes the maturity board and `docs/assets/graph.json`).
